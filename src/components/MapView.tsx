@@ -36,6 +36,8 @@ export default function MapView({ theme, people, ranked, selectedId, onSelect }:
   const [ready, setReady] = useState(false);
   const [, setFrame] = useState(0); // bumped whenever the map moves, so the overlay redraws
   const [size, setSize] = useState({ w: 0, h: 0 });
+  const userMoved = useRef(false);
+  const refit = useRef<(animate: boolean) => void>(() => {});
   const selected = ranked.find(r => r.place.id === selectedId);
   const routes = useRoutes(people, selected?.place);
 
@@ -55,10 +57,20 @@ export default function MapView({ theme, people, ranked, selectedId, onSelect }:
     map.touchZoomRotate.disableRotation();
     map.on('load', () => setReady(true));
     map.on('move', () => setFrame(f => f + 1));
-    map.on('resize', () => setSize({ w: container.clientWidth, h: container.clientHeight }));
-    setSize({ w: container.clientWidth, h: container.clientHeight });
+    // Remember when the person moves the map themselves (events from code have no originalEvent).
+    map.on('movestart', e => { if ('originalEvent' in e && e.originalEvent) userMoved.current = true; });
+
+    // If the page was laid out while hidden, the map can start at a default 400×300 size.
+    // Watch the box and resize the map to fill it; re-frame the results unless the user has moved the map.
+    const observer = new ResizeObserver(() => {
+      map.resize();
+      setSize({ w: container.clientWidth, h: container.clientHeight });
+      if (!userMoved.current) refit.current(false);
+    });
+    observer.observe(container);
     mapRef.current = map;
     return () => {
+      observer.disconnect();
       map.remove();
       mapRef.current = null;
     };
@@ -76,6 +88,7 @@ export default function MapView({ theme, people, ranked, selectedId, onSelect }:
   const fitAll = (animate = true) => {
     const map = mapRef.current;
     if (!map) return;
+    userMoved.current = false;
     const points: Coordinates[] = [...people, ...ranked.map(r => r.place)];
     if (points.length === 0) return;
     const bounds = new LngLatBounds();
@@ -88,6 +101,7 @@ export default function MapView({ theme, people, ranked, selectedId, onSelect }:
       duration: animate ? 900 : 0,
     });
   };
+  refit.current = fitAll; // the resize watcher always calls the latest version
   useEffect(() => {
     if (ready) fitAll();
     // eslint-disable-next-line react-hooks/exhaustive-deps
