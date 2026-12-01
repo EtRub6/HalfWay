@@ -1,0 +1,220 @@
+{
+ "people": [
+  {
+   "id": "demo-0",
+   "name": "Maya",
+   "address": "Edison, NJ",
+   "lat": 40.5005351,
+   "lon": -74.3983939,
+   "matchedAddress": "Edison, Middlesex County, New Jersey, United States"
+  },
+  {
+   "id": "demo-1",
+   "name": "Jordan",
+   "address": "Piscataway, NJ",
+   "lat": 40.5464326,
+   "lon": -74.4660542,
+   "matchedAddress": "Piscataway Township, Middlesex County, New Jersey, United States"
+  },
+  {
+   "id": "demo-2",
+   "name": "Sam",
+   "address": "New Brunswick, NJ",
+   "lat": 40.4936119,
+   "lon": -74.4436416,
+   "matchedAddress": "New Brunswick, Middlesex County, New Jersey, United States"
+  }
+ ],
+ "center": {
+  "lat": 40.513526533333334,
+  "lon": -74.43602990000001
+ },
+ "ranked": [
+  {
+   "place": {
+    "id": "node/4404553692",
+    "name": "Paparazzi Cafe",
+    "lat": 40.4999002,
+    "lon": -74.4461807,
+    "kind": "cafe",
+    "cuisine": "cafe"
+   },
+   "times": [
+    428.8,
+    465.1,
+    154.9
+   ],
+   "maxTime": 465.1,
+   "totalTime": 1048.8000000000002,
+   "spread": 310.20000000000005
+  },
+  {
+   "place": {
+    "id": "node/1982259435",
+    "name": "Old Man Rafferty's",
+    "lat": 40.4965713,
+    "lon": -74.4438038,
+    "kind": "restaurant"
+   },
+   "times": [
+    450.7,
+    504.2,
+    112.5
+   ],
+   "maxTime": 504.2,
+   "totalTime": 1067.4,
+   "spread": 391.7
+  },
+  {
+   "place": {
+    "id": "node/4424408086",
+    "name": "honeygrow",
+    "lat": 40.4991106,
+    "lon": -74.4481663,
+    "kind": "restaurant",
+    "address": "36 College Avenue, New Brunswick"
+   },
+   "times": [
+    447.9,
+    484.2,
+    165.3
+   ],
+   "maxTime": 484.2,
+   "totalTime": 1097.3999999999999,
+   "spread": 318.9
+  },
+  {
+   "place": {
+    "id": "node/4978432687",
+    "name": "RU Hungry",
+    "lat": 40.4990167,
+    "lon": -74.4482554,
+    "kind": "restaurant",
+    "cuisine": "regional, sandwich, fast food",
+    "address": "95 Hamilton Street, New Brunswick"
+   },
+   "times": [
+    448.9,
+    485.2,
+    164.3
+   ],
+   "maxTime": 485.2,
+   "totalTime": 1098.3999999999999,
+   "spread": 320.9
+  },
+  {
+   "place": {
+    "id": "node/4425848845",
+    "name": "Starbucks",
+    "lat": 40.4974685,
+    "lon": -74.4468142,
+    "kind": "cafe",
+    "cuisine": "coffee shop",
+    "address": "100 Somerset Street, New Brunswick"
+   },
+   "times": [
+    440.8,
+    509.1,
+    150.1
+   ],
+   "maxTime": 509.1,
+   "totalTime": 1100,
+   "spread": 359
+  },
+  {
+   "place": {
+    "id": "node/4530766813",
+    "name": "Starbucks",
+    "lat": 40.4992414,
+    "lon": -74.4483147,
+    "kind": "cafe",
+    "cuisine": "coffee shop",
+    "address": "38 College Avenue, New Brunswick"
+   },
+   "times": [
+    453,
+    489.2,
+    177
+   ],
+   "maxTime": 489.2,
+   "totalTime": 1119.2,
+   "spread": 312.2
+  },
+  {
+   "place": {
+    "id": "node/2974468973",
+    "name": "Diesel & Duke",
+    "lat": 40.4996879,
+    "lon": -74.4532542,
+    "kind": "restaurant",
+    "cuisine": "burger",
+    "address": "139 Easton Avenue, New Brunswick"
+   },
+   "times": [
+    461.4,
+    504.2,
+    170.7
+   ],
+   "maxTime": 504.2,
+   "totalTime": 1136.3,
+   "spread": 333.5
+  },
+  {
+   "place": {
+    "id": "node/1982259924",
+    "name": "Cuzin's Seafood Clam Bar",
+    "lat": 40.4967304,
+    "lon": -74.4425781,
+    "kind": "restaurant"
+   },
+   "times": [
+    377.5,
+    519.4,
+    76.2
+   ],
+   "maxTime": 519.4,
+   "totalTime": 973.1,
+   "spread": 443.2
+  },
+  {
+   "place": {
+    "id": "node/8679935275",
+    "name": "Blackthorn Restaurant & Irish Pub",
+    "lat": 40.4962823,
+    "lon": -74.442444,
+    "kind": "restaurant",
+    "cuisine": "irish, pub",
+    "address": "61 Church Street, New Brunswick"
+   },
+   "times": [
+    390.3,
+    532.2,
+    74.5
+   ],
+   "maxTime": 532.2,
+   "totalTime": 997,
+   "spread": 457.70000000000005
+  },
+  {
+   "place": {
+    "id": "node/1982193491",
+    "name": "Steakhouse 85",
+    "lat": 40.4961772,
+    "lon": -74.4433077,
+    "kind": "restaurant",
+    "cuisine": "steak house",
+    "address": "85 Church Street, New Brunswick"
+   },
+   "times": [
+    400.9,
+    542.8,
+    85.1
+   ],
+   "maxTime": 542.8,
+   "totalTime": 1028.8,
+   "spread": 457.69999999999993
+  }
+ ],
+ "candidateCount": 30,
+ "searchRadius": 1558.4706360251234
+}
