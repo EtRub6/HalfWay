@@ -144,7 +144,7 @@ export default function App() {
             Addresses by Photon and Nominatim, places by the Overpass API, drive times by OSRM,
             map data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>.
           </p>
-          <p>Made by our group at Rutgers Blueprint, fall 2026.</p>
+          <p>Made by Ethan, Dennis, Aprant, and Kevin at Rutgers Blueprint, fall 2026.</p>
         </footer>
       </aside>
     </div>

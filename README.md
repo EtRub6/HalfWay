@@ -4,6 +4,10 @@
 
 Rutgers Blueprint — Frontend SWE Fellowship, Fall 2026 final project. Built with React, TypeScript, and Vite.
 
+**Team:** Ethan Rubinstein, Dennis, Aprant, and Kevin.
+
+**Live site:** https://etrub6.github.io/HalfWay/
+
 ## Run it
 
 Node.js 22.12+.
